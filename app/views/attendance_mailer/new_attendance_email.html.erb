@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta content="text/html; charset=UTF-8" http-equiv="Content-Type">
+    <style>
+      body { font-family: Arial, sans-serif; color: #333; }
+      .container { max-width: 600px; margin: auto; padding: 20px; }
+      h1 { color: #2c7be5; }
+      .event { background: #f6f9fc; padding: 16px; border-radius: 6px; margin: 20px 0; }
+      .footer { color: #888; font-size: 12px; margin-top: 30px; }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h1>Bonne nouvelle, <%= @admin.first_name %> !</h1>
+
+      <p>
+        <strong><%= @participant.first_name %> <%= @participant.last_name %></strong>
+        vient de s'inscrire à ton événement.
+      </p>
+
+      <div class="event">
+        <h3><%= @event.title %></h3>
+        <p>
+          📍 <%= @event.location %><br>
+          📅 <%= @event.start_date.strftime("%d/%m/%Y à %H:%M") %><br>
+          ⏱️ <%= @event.duration %> minutes<br>
+          💶 <%= @event.price %> €
+        </p>
+      </div>
+
+      <p>
+        Tu peux retrouver la liste complète des participants depuis ton tableau de bord.
+      </p>
+
+      <p>À très vite,<br>L'équipe EventFreeka</p>
+
+      <p class="footer">
+        Email automatique — merci de ne pas répondre.
+      </p>
+    </div>
+  </body>
+</html>

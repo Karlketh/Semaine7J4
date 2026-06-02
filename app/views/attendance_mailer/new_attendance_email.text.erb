@@ -1,0 +1,17 @@
+Bonne nouvelle, <%= @admin.first_name %> !
+==========================================================
+
+<%= @participant.first_name %> <%= @participant.last_name %> vient de
+s'inscrire à ton événement :
+
+Titre       : <%= @event.title %>
+Lieu        : <%= @event.location %>
+Date        : <%= @event.start_date.strftime("%d/%m/%Y à %H:%M") %>
+Durée       : <%= @event.duration %> minutes
+Prix        : <%= @event.price %> €
+
+Tu peux retrouver la liste complète des participants
+depuis ton tableau de bord.
+
+À très vite,
+L'équipe EventFreeka
